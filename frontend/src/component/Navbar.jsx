@@ -98,8 +98,8 @@ const Navbar = () => {
           <Link to="/restaurants" className="nav-link">
             <span className="nav-icon"></span> Restaurants
           </Link>
-          <Link to="/offers" className="nav-link">
-            <span className="nav-icon"></span> Offers
+          <Link to="/About" className="nav-link">
+            <span className="nav-icon"></span> About
           </Link>
           <Link to="/track" className="nav-link">
             <span className="nav-icon"></span> Track Order
